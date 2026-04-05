@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aakansha Chandela — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__ring"></div>
+    <span class="loader__text">Loading…</span>
+  </div>
+  
+  <!-- ░░ CURSOR ░░ -->
+  <div id="cursor" class="cursor" aria-hidden="true"></div>
+  <div id="cursor-trail" class="cursor-trail" aria-hidden="true"></div>
+  
+  <!-- ░░ NAVBAR ░░ -->
+  <header id="navbar" class="navbar" role="banner">
+    <div class="navbar__inner container">
+      <a href="#hero" class="navbar__logo" aria-label="Home">
+        <span class="logo-first">Aakansha</span>
+        <span class="logo-last">Chandela</span>
+      </a>
+      
+      <!--
+      <button class="navbar__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      -->
+      
+      <nav class="navbar__nav" id="nav-menu" aria-label="Primary navigation">
+        <ul class="navbar__links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#activities" class="nav-link">Activities</a></li>
+          <li><a href="#strengths" class="nav-link">Strengths</a></li>
+          <li><a href="#contact" class="nav-link cta-nav">Contact</a></li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+  
+  <main>
+    
+    <!-- ░░ HERO ░░ -->
+    <section id="hero" class="hero" aria-label="Hero">
+      <div class="hero__bg-orb orb-1" aria-hidden="true"></div>
+      <div class="hero__bg-orb orb-2" aria-hidden="true"></div>
+      <div class="hero__bg-orb orb-3" aria-hidden="true"></div>
+      
+      <div class="hero__content container">
+        <p class="hero__eyebrow reveal-up">Hello, I'm</p>
+        <h1 class="hero__name reveal-up delay-1">
+          Aakansha<br /><em>Chandela</em>
+        </h1>
+        <p class="hero__title reveal-up delay-2">
+          Aspiring Professional &nbsp;·&nbsp; Entry-Level Candidate
+        </p>
+        <p class="hero__location reveal-up delay-3">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+            <circle cx="12" cy="9" r="2.5" />
+          </svg>
+          Hapur, Uttar Pradesh, India
+        </p>
+        <div class="hero__actions reveal-up delay-4">
+          <a href="#contact" class="btn btn--primary">Get in Touch</a>
+          <a href="#about" class="btn btn--ghost">Explore More</a>
+        </div>
+      </div>
+      
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+    
+    <!-- ░░ ABOUT ░░ -->
+    <section id="about" class="section about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-label reveal-up">About Me</div>
+        <h2 id="about-heading" class="section-title reveal-up delay-1">Career Objective</h2>
+        
+        <div class="glass-card about__card reveal-up delay-2">
+          <div class="about__quote-mark" aria-hidden="true">"</div>
+          <p class="about__text">
+            To start my career with an organization where I can utilize my skills and knowledge,
+            grow professionally, and contribute to the success of the organization.
+            Seeking an entry-level position to begin my professional career.
+          </p>
+          <div class="about__meta">
+            <span class="badge">Open to Work</span>
+            <span class="badge">Entry Level</span>
+            <span class="badge">Fresher</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- ░░ EDUCATION ░░ -->
+    <section id="education" class="section education" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section-label reveal-up">Academic Background</div>
+        <h2 id="edu-heading" class="section-title reveal-up delay-1">Education</h2>
+        
+        <div class="timeline">
+          
+          <article class="timeline__item reveal-left delay-1">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__year">2027 (Expected)</span>
+              <h3 class="timeline__degree">Continuing Studies</h3>
+              <p class="timeline__school">Higher Education</p>
+              <div class="timeline__bar">
+                <span class="timeline__progress" style="--pct:100%"></span>
+              </div>
+              <p class="timeline__note">Currently Pursuing</p>
+            </div>
+          </article>
+          
+          <article class="timeline__item reveal-right delay-2">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__year">2019 – 2020</span>
+              <h3 class="timeline__degree">10th — High School</h3>
+              <p class="timeline__school">UP Board &nbsp;·&nbsp; Vip Inter College</p>
+              <div class="timeline__bar">
+                <span class="timeline__progress" style="--pct:82%"></span>
+              </div>
+              <p class="timeline__note">Percentage: <strong>82%</strong></p>
+            </div>
+          </article>
+          
+          <article class="timeline__item reveal-left delay-3">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__year">2021 – 2022</span>
+              <h3 class="timeline__degree">12th — Senior Secondary</h3>
+              <p class="timeline__school">UP Board &nbsp;·&nbsp; Vip Inter College</p>
+              <div class="timeline__bar">
+                <span class="timeline__progress" style="--pct:80%"></span>
+              </div>
+              <p class="timeline__note">Percentage: <strong>80%</strong></p>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+    <!-- ░░ SKILLS ░░ -->
+    <section id="skills" class="section skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-label reveal-up">What I Bring</div>
+        <h2 id="skills-heading" class="section-title reveal-up delay-1">Skills</h2>
+        
+        <div class="skills__grid">
+          
+          <article class="glass-card skill-card reveal-up delay-1" data-icon="💻">
+            <div class="skill-card__icon" aria-hidden="true">💻</div>
+            <h3 class="skill-card__name">Basic Computer Knowledge</h3>
+            <p class="skill-card__type">Technical</p>
+          </article>
+          
+          <article class="glass-card skill-card reveal-up delay-2" data-icon="🤝">
+            <div class="skill-card__icon" aria-hidden="true">🤝</div>
+            <h3 class="skill-card__name">Public Relations</h3>
+            <p class="skill-card__type">Interpersonal</p>
+          </article>
+          
+          <article class="glass-card skill-card reveal-up delay-3" data-icon="👥">
+            <div class="skill-card__icon" aria-hidden="true">👥</div>
+            <h3 class="skill-card__name">Teamwork</h3>
+            <p class="skill-card__type">Interpersonal</p>
+          </article>
+          
+          <article class="glass-card skill-card reveal-up delay-1" data-icon="⏰">
+            <div class="skill-card__icon" aria-hidden="true">⏰</div>
+            <h3 class="skill-card__name">Time Management</h3>
+            <p class="skill-card__type">Organizational</p>
+          </article>
+          
+          <article class="glass-card skill-card reveal-up delay-2" data-icon="🏆">
+            <div class="skill-card__icon" aria-hidden="true">🏆</div>
+            <h3 class="skill-card__name">Leadership</h3>
+            <p class="skill-card__type">Management</p>
+          </article>
+          
+          <article class="glass-card skill-card reveal-up delay-3" data-icon="🗣️">
+            <div class="skill-card__icon" aria-hidden="true">🗣️</div>
+            <h3 class="skill-card__name">Effective Communication</h3>
+            <p class="skill-card__type">Interpersonal</p>
+          </article>
+          
+          <article class="glass-card skill-card reveal-up delay-1" data-icon="🧠">
+            <div class="skill-card__icon" aria-hidden="true">🧠</div>
+            <h3 class="skill-card__name">Critical Thinking</h3>
+            <p class="skill-card__type">Analytical</p>
+          </article>
+          
+          <article class="glass-card skill-card reveal-up delay-2" data-icon="✏️">
+            <div class="skill-card__icon" aria-hidden="true">✏️</div>
+            <h3 class="skill-card__name">Editing</h3>
+            <p class="skill-card__type">Creative</p>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+    <!-- ░░ EXPERIENCE ░░ -->
+    <section id="experience" class="section experience" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="section-label reveal-up">Work History</div>
+        <h2 id="exp-heading" class="section-title reveal-up delay-1">Experience</h2>
+        
+        <div class="glass-card exp-card reveal-up delay-2">
+          <div class="exp-card__left">
+            <div class="exp-card__badge" aria-label="Fresher badge">🌱</div>
+          </div>
+          <div class="exp-card__right">
+            <h3 class="exp-card__role">Entry-Level Candidate</h3>
+            <p class="exp-card__company">Ready to Begin Professional Journey</p>
+            <p class="exp-card__desc">
+              As a fresher, I bring enthusiasm, a strong willingness to learn, and a foundation of
+              soft skills that make me a valuable addition to any team. I am eager to apply my
+              academic knowledge in a real-world professional environment.
+            </p>
+            <div class="exp-card__tags">
+              <span class="badge">Fresher</span>
+              <span class="badge">Quick Learner</span>
+              <span class="badge">Motivated</span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+    
+    <!-- ░░ EXTRA-CURRICULAR ░░ -->
+    <section id="activities" class="section activities" aria-labelledby="act-heading">
+      <div class="container">
+        <div class="section-label reveal-up">Beyond Academics</div>
+        <h2 id="act-heading" class="section-title reveal-up delay-1">Extra-Curricular Activities</h2>
+        
+        <div class="activities__grid">
+          
+          <article class="glass-card activity-card reveal-up delay-2">
+            <div class="activity-card__icon" aria-hidden="true">♻️</div>
+            <div class="activity-card__body">
+              <h3 class="activity-card__title">"Waste to Best" Competition</h3>
+              <p class="activity-card__desc">
+                Participated in an innovative competition focused on sustainability.
+                Created functional and artistic items entirely from recyclable materials,
+                demonstrating creativity and environmental consciousness.
+              </p>
+            </div>
+            <div class="activity-card__shine" aria-hidden="true"></div>
+          </article>
+          
+          <article class="glass-card activity-card reveal-up delay-3">
+            <div class="activity-card__icon" aria-hidden="true">🎨</div>
+            <div class="activity-card__body">
+              <h3 class="activity-card__title">Creative Upcycling</h3>
+              <p class="activity-card__desc">
+                Transformed discarded materials into innovative items, showcasing
+                problem-solving skills, artistic flair, and a commitment to sustainable living.
+              </p>
+            </div>
+            <div class="activity-card__shine" aria-hidden="true"></div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+    <!-- ░░ STRENGTHS & WEAKNESSES ░░ -->
+    <section id="strengths" class="section sw" aria-labelledby="sw-heading">
+      <div class="container">
+        <div class="section-label reveal-up">Self Awareness</div>
+        <h2 id="sw-heading" class="section-title reveal-up delay-1">Strengths &amp; Areas to Grow</h2>
+        
+        <div class="sw__grid">
+          
+          <article class="glass-card sw-card sw-card--strength reveal-left delay-2">
+            <div class="sw-card__header">
+              <span class="sw-card__icon" aria-hidden="true">💪</span>
+              <h3 class="sw-card__title">Strengths</h3>
+            </div>
+            <ul class="sw-card__list" role="list">
+              <li>
+                <span class="sw-list__dot" aria-hidden="true"></span>
+                Hardworking
+              </li>
+              <li>
+                <span class="sw-list__dot" aria-hidden="true"></span>
+                Self-Motivated
+              </li>
+            </ul>
+          </article>
+          
+          <article class="glass-card sw-card sw-card--weakness reveal-right delay-2">
+            <div class="sw-card__header">
+              <span class="sw-card__icon" aria-hidden="true">🌱</span>
+              <h3 class="sw-card__title">Areas to Grow</h3>
+            </div>
+            <ul class="sw-card__list" role="list">
+              <li>
+                <span class="sw-list__dot" aria-hidden="true"></span>
+                Managing Nervousness
+              </li>
+              <li>
+                <span class="sw-list__dot" aria-hidden="true"></span>
+                Public Speaking (Actively Improving)
+              </li>
+            </ul>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+    <!-- ░░ CONTACT ░░ -->
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-label reveal-up">Let's Connect</div>
+        <h2 id="contact-heading" class="section-title reveal-up delay-1">Get in Touch</h2>
+        
+        <div class="contact__layout">
+          
+          <div class="contact__info reveal-left delay-2">
+            <p class="contact__intro">
+              I'm excited to connect with opportunities and people who share a
+              passion for growth and excellence. Feel free to reach out!
+            </p>
+            
+            <ul class="contact__details" role="list">
+              <li class="contact__detail">
+                <span class="contact__detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </span>
+                <a href="mailto:chandelaaakansha04@gmail.com" class="contact__link">
+                  chandelaaakansha04@gmail.com
+                </a>
+              </li>
+              <li class="contact__detail">
+                <span class="contact__detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z" />
+                  </svg>
+                </span>
+                <a href="tel:+918077577396" class="contact__link">+91 8077577396</a>
+              </li>
+              <li class="contact__detail">
+                <span class="contact__detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+                    <circle cx="12" cy="9" r="2.5" />
+                  </svg>
+                </span>
+                <span>Hapur, Uttar Pradesh, India</span>
+              </li>
+            </ul>
+          </div>
+          
+          <form class="glass-card contact__form reveal-right delay-3" id="contact-form" novalidate aria-label="Contact form">
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Priya Sharma" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Write your message here…" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Send Message</span>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+            <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+          </form>
+          
+        </div>
+      </div>
+    </section>
+    
+  </main>
+  
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p class="footer__name">Aakansha Chandela</p>
+      <p class="footer__copy">
+        &copy; <span id="year"></span> — Crafted with passion &amp; dedication
+      </p>
+      <p class="footer__tagline">Aspiring Professional · Hapur, UP</p>
+    </div>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+
+</html>
